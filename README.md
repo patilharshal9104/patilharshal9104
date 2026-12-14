@@ -3,5 +3,5 @@ Full Stack AI Developer building scalable, production-ready systems and AI-power
 ## 🧰 TECH ARSENAL
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,python,js,ts,html,react,nextjs,nodejs,express,fastapi,mongodb,postgres,redis,firebase,docker,git,github,postman,linux,vscode&perline=10" />
+  <img src="https://skillicons.dev/icons?i=cpp,python,js,ts,html,react,nextjs,nodejs,express,fastapi,mongodb,postgres,redis,firebase,docker,git,github,postman&perline=10" />
 </p>
